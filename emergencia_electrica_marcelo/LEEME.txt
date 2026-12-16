@@ -1,0 +1,22 @@
+# Emergencia Eléctrica – Marcelo Vargas
+
+Este paquete contiene un **prototipo instalable tipo PWA** (aplicación web progresiva), con el logo circular, formulario de emergencia, selección de fotos, solicitud de ubicación GPS y apertura de WhatsApp al +56 9 5369 6125.
+
+## Probar
+1. Publica esta carpeta en un hosting HTTPS (el GPS y la instalación PWA requieren HTTPS, salvo localhost).
+2. Abre la dirección desde Chrome en Android.
+3. Pulsa el menú de Chrome > “Instalar aplicación” o “Añadir a pantalla principal”.
+
+## Importante: límites de esta versión
+- El botón de WhatsApp prepara un mensaje para que el usuario lo revise y envíe. No envía mensajes silenciosamente.
+- La ubicación requiere permiso del usuario.
+- Las fotos pueden compartirse mediante el menú del teléfono si el navegador lo admite; si no, deben adjuntarse manualmente en WhatsApp.
+- El panel incluido es solo una demostración local: guarda registros en el almacenamiento del mismo dispositivo. **No es un panel privado en la nube**, no sincroniza entre clientes y administrador y no debe usarse para recibir emergencias reales.
+- Para producción se necesita backend seguro, base de datos, autenticación del administrador, almacenamiento de fotos, HTTPS, despliegue y configuración oficial de WhatsApp Business Platform/proveedor para notificaciones automatizadas.
+
+## Archivos
+- `index.html`: interfaz y funciones de demostración.
+- `manifest.webmanifest`, `sw.js`: instalación y caché PWA.
+- `icons/`: logo circular y tamaños de icono.
+
+Este ZIP **no es todavía un APK Android compilado**. Para generar un APK hay que empaquetar/publicar la aplicación y compilarla con Android Studio/Gradle; este entorno no dispone del SDK Android/Gradle necesario.
